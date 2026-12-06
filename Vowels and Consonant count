@@ -1,0 +1,23 @@
+vowels = "aeuio"
+consonant = "bcdfghjklmnpqrstvwxyz"
+
+vowel_count = 0
+consonant_count = 0
+
+word = input("Enter a word")
+
+for i in word:
+    if i in vowels:
+        vowel_count += 1
+    elif i in consonant:
+        consonant_count += 1
+
+print(vowel_count)
+print(consonant_count)
+
+if vowel_count > consonant_count:
+    print("Vowel heavy word")
+elif vowel_count < consonant_count:
+    print("Consonant heavy word")
+else:
+    print("balanced word")
